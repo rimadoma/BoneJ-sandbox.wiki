@@ -19,5 +19,5 @@
 5. Use @Nullable annotation from ```javax.annotation.Nullable``` when method parameters can be left null
 6. Mark regions with ```//region``` ... ```//endregion```. They are handy in IntelliJ.
 7. Explicitly declare the types of your ```@Parameters```
-8. Declare ```@Parameters``` in the following order: ```ItemIO.INPUT```, ```ItemIO.BOTH```, ```ItemIO.OUTPUT```
+8. Declare ```@Parameters``` in the following order: ```ItemIO.INPUT```, ```ItemIO.BOTH```, ```ItemIO.OUTPUT```, services
 
